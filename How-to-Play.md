@@ -1,1 +1,5 @@
-"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+Run the game
+Use the number line to move the cat to the same dot the mouse is on to catch it
+Enter a number into the box you think would catch the mouse and press go (negative numbers are allowed.)
+Once you catch the mouse it will move to a new dot and the numbers on the line will change.
+The numbers on the number line are determined by multiplying the dot position (0,1,2,3...) by the level number.
