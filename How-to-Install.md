@@ -1,1 +1,13 @@
-"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+# Installing from source
+
+    Switch to KittyCount.Activity directory
+
+##     Create package by running
+        python setup.py genpot
+        python setup.py build
+        python setup.py dist_xo
+
+    Create symlink to development activity using
+        python setup.py dev
+
+## If Activity does not show up, restart Sugar
