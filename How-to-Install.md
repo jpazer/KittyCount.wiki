@@ -1,7 +1,7 @@
 # Installing from source
-    Download sourcecode from [https://github.com/jpazer/KittyCount/](https://github.com/jpazer/KittyCount/)
 
-    Switch to KittyCount.Activity directory
+* Download [sourcecode](https://github.com/jpazer/KittyCount/)
+* Switch to KittyCount.Activity directory
 
 ###    Create package by running
         python setup.py genpot
